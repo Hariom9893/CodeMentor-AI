@@ -1,0 +1,3 @@
+{"instruction":"Explain this Python code and improve it","input":"def add(a,b): return a+b","output":"This function adds two numbers. It has O(1) time complexity. Add type hints for better readability: def add(a:int,b:int)->int: return a+b"}
+{"instruction":"Review this linked list code","input":"while head: print(head.val); head=head.next","output":"This traverses a linked list. Time complexity O(n), space O(1). It is correct for traversal."}
+{"instruction":"Find bug in Python code","input":"for i in range(len(arr)): print(arr[i+1])","output":"Bug: i+1 causes index out of range at last iteration. Use range(len(arr)-1)."}

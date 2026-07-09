@@ -1,0 +1,6 @@
+codementor-adapter/
+codementor-lora/
+*.pt
+*.pth
+*.safetensors
+__pycache__/
